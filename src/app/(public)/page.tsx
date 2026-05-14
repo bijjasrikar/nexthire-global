@@ -25,45 +25,80 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
-      <section className="relative bg-primary-50 py-20 lg:py-32 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1524492459423-5b23b5d0c735?q=80&w=2069&auto=format&fit=crop')] bg-cover bg-center opacity-10"></div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center max-w-3xl mx-auto">
-            <motion.h1 
-              initial="hidden"
-              animate="visible"
-              variants={fadeIn}
-              className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight mb-6"
+      <section className="relative min-h-[90vh] flex items-center pt-20 pb-12 overflow-hidden bg-slate-900">
+        <div className="absolute inset-0 z-0">
+          <div className="absolute inset-0 bg-gradient-to-r from-primary-950 via-primary-900/90 to-transparent z-10"></div>
+          <img 
+            src="https://images.unsplash.com/photo-1524492459423-5b23b5d0c735?q=80&w=2069&auto=format&fit=crop" 
+            alt="Hyderabad Skyline" 
+            className="w-full h-full object-cover opacity-40"
+          />
+        </div>
+        
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+          <div className="max-w-3xl">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
             >
-              Find Your Next <span className="text-primary-600">Dream Job</span> With NextHire Global
-            </motion.h1>
-            <motion.p 
-              initial="hidden"
-              animate="visible"
-              variants={fadeIn}
-              className="text-lg md:text-xl text-slate-600 mb-10"
-            >
-              We connect exceptional talent with world-class organizations. Your journey to a fulfilling career starts here.
-            </motion.p>
-            
-            <motion.div 
-              initial="hidden"
-              animate="visible"
-              variants={fadeIn}
-              className="bg-white p-2 rounded-2xl shadow-lg max-w-2xl mx-auto flex flex-col sm:flex-row gap-2"
-            >
-              <div className="relative flex-grow flex items-center">
-                <Search className="absolute left-3 text-slate-400" size={20} />
-                <input 
-                  type="text" 
-                  placeholder="Job title, keywords, or company" 
-                  className="w-full pl-10 pr-4 py-3 rounded-xl border-none focus:ring-0 text-slate-900"
-                />
+              <span className="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wider text-primary-400 uppercase bg-primary-950/50 border border-primary-800 rounded-full">
+                Leading Recruitment Agency in India
+              </span>
+              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-8">
+                Your Next <span className="text-primary-500">Global Career</span> Move Starts Here
+              </h1>
+              <p className="text-xl text-slate-300 mb-12 max-w-2xl leading-relaxed">
+                NextHire Global connects top-tier Indian talent with world-class organizations. From HITEC City to the world, we bridge the gap between ambition and opportunity.
+              </p>
+              
+              <div className="bg-white/10 backdrop-blur-md p-2 rounded-2xl border border-white/20 shadow-2xl max-w-2xl flex flex-col sm:flex-row gap-2">
+                <div className="relative flex-grow flex items-center">
+                  <Search className="absolute left-4 text-slate-300" size={22} />
+                  <input 
+                    type="text" 
+                    placeholder="Search by role or company..." 
+                    className="w-full pl-12 pr-4 py-4 bg-transparent border-none focus:ring-0 text-white placeholder-slate-400 text-lg"
+                  />
+                </div>
+                <Button size="lg" className="rounded-xl px-8 h-14 text-lg">
+                  Find Jobs
+                </Button>
               </div>
-              <Button size="lg" className="rounded-xl w-full sm:w-auto">
-                Search Jobs
-              </Button>
+              
+              <div className="mt-12 flex flex-wrap gap-6 text-slate-300">
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 size={18} className="text-primary-500" />
+                  <span className="text-sm">Verified Employers</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 size={18} className="text-primary-500" />
+                  <span className="text-sm">Global Placements</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 size={18} className="text-primary-500" />
+                  <span className="text-sm">Expert Career Advice</span>
+                </div>
+              </div>
             </motion.div>
+          </div>
+        </div>
+        
+        {/* Abstract shapes for design */}
+        <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-primary-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+      </section>
+
+      {/* Trusted By Section */}
+      <section className="py-12 bg-white border-b border-slate-100">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-sm font-semibold text-slate-400 uppercase tracking-widest mb-8">Trusted by Global Industry Leaders</p>
+          <div className="flex flex-wrap justify-center items-center gap-12 md:gap-20 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+            {/* Using text logos for now since they look cleaner in a row */}
+            <span className="text-2xl font-bold text-slate-900 tracking-tighter">TECHCORP</span>
+            <span className="text-2xl font-bold text-slate-900 tracking-tighter">INNOVATE</span>
+            <span className="text-2xl font-bold text-slate-900 tracking-tighter">CREATIVE.CO</span>
+            <span className="text-2xl font-bold text-slate-900 tracking-tighter">GLOBALNET</span>
+            <span className="text-2xl font-bold text-slate-900 tracking-tighter">FUTURE.AI</span>
           </div>
         </div>
       </section>
@@ -92,12 +127,48 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services Overview */}
-      <section className="py-20 bg-slate-50">
+      {/* How It Works */}
+      <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4">Our Services</h2>
-            <p className="text-slate-600">Comprehensive recruitment solutions tailored to your unique needs.</p>
+          <div className="text-center max-w-2xl mx-auto mb-20">
+            <h2 className="text-4xl font-bold text-slate-900 mb-4">How It Works</h2>
+            <p className="text-lg text-slate-600">Your simple path to professional success.</p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-12 relative">
+            {/* Connecting line */}
+            <div className="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-slate-100 -translate-y-1/2 z-0"></div>
+            
+            {[
+              { step: '01', title: 'Upload Your CV', desc: 'Share your professional journey with us through our easy upload process.' },
+              { step: '02', title: 'AI-Driven Matching', desc: 'Our advanced technology finds the perfect roles based on your skills and goals.' },
+              { step: '03', title: 'Expert Interviews', desc: 'Prepare with our consultants and land your dream role with top employers.' }
+            ].map((item, idx) => (
+              <div key={idx} className="relative z-10 text-center bg-white p-6">
+                <div className="w-16 h-16 bg-primary-600 text-white rounded-2xl flex items-center justify-center mx-auto mb-8 text-2xl font-bold shadow-xl shadow-primary-200">
+                  {item.step}
+                </div>
+                <h3 className="text-2xl font-bold text-slate-900 mb-4">{item.title}</h3>
+                <p className="text-slate-600 leading-relaxed">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Services Overview */}
+      <section className="py-24 bg-slate-50 relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+            <div className="max-w-2xl">
+              <h2 className="text-4xl font-bold text-slate-900 mb-4">Our Premium Services</h2>
+              <p className="text-lg text-slate-600 leading-relaxed">
+                Whether you're an ambitious professional or a growing organization, we provide the strategic edge you need to excel in the global market.
+              </p>
+            </div>
+            <Link href="/services">
+              <Button variant="outline" className="h-12 px-8">View All Services</Button>
+            </Link>
           </div>
 
           <motion.div 
@@ -108,22 +179,22 @@ export default function Home() {
             className="grid md:grid-cols-3 gap-8"
           >
             {[
-              { icon: Building2, title: 'For Employers', desc: 'Find top talent quickly with our customized staffing and executive search solutions.' },
-              { icon: Users, title: 'For Job Seekers', desc: 'Discover career-defining opportunities across various industries globally.' },
-              { icon: Target, title: 'HR Consulting', desc: 'Expert guidance on talent strategy, employer branding, and workforce planning.' }
+              { icon: Building2, title: 'Global Talent Sourcing', desc: 'Customized recruitment strategies for companies seeking high-impact leadership.' },
+              { icon: Users, title: 'Career Acceleration', desc: 'Bespoke career guidance and placement for professionals ready for their next big leap.' },
+              { icon: Target, title: 'Strategic HR Consulting', desc: 'Optimizing your workforce through expert talent management and organizational design.' }
             ].map((service, index) => (
               <motion.div 
                 key={index}
                 variants={fadeIn}
-                className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-slate-100"
+                className="group bg-white p-10 rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 flex flex-col h-full"
               >
-                <div className="w-14 h-14 bg-primary-50 rounded-xl flex items-center justify-center mb-6 text-primary-600">
-                  <service.icon size={28} />
+                <div className="w-16 h-16 bg-primary-50 rounded-2xl flex items-center justify-center mb-8 text-primary-600 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300">
+                  <service.icon size={32} />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-3">{service.title}</h3>
-                <p className="text-slate-600 mb-6">{service.desc}</p>
-                <Link href="/services" className="text-primary-600 font-medium inline-flex items-center hover:text-primary-700">
-                  Learn more <ArrowRight size={16} className="ml-2" />
+                <h3 className="text-2xl font-bold text-slate-900 mb-4">{service.title}</h3>
+                <p className="text-slate-600 mb-8 flex-grow leading-relaxed">{service.desc}</p>
+                <Link href="/services" className="text-primary-600 font-bold inline-flex items-center group/link">
+                  Explore <ArrowRight size={18} className="ml-2 group-hover/link:translate-x-1 transition-transform" />
                 </Link>
               </motion.div>
             ))}
@@ -132,37 +203,82 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-12">
-          <div className="md:w-1/2">
-            <img 
-              src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=2070&auto=format&fit=crop" 
-              alt="Indian professional meeting" 
-              className="rounded-2xl shadow-xl"
-            />
-          </div>
-          <div className="md:w-1/2">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6">Why Choose NextHire Global?</h2>
-            <div className="space-y-6">
-              {[
-                'Global network of top-tier professionals and leading organizations.',
-                'AI-driven matching technology for faster, more accurate placements.',
-                'Dedicated consultants with deep industry-specific expertise.',
-                'Commitment to diversity, equity, and inclusion in hiring.'
-              ].map((item, idx) => (
-                <div key={idx} className="flex items-start gap-4">
-                  <div className="mt-1">
-                    <CheckCircle2 className="text-primary-500" size={24} />
+      <section className="py-32 bg-white overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col lg:flex-row items-center gap-20">
+            <div className="lg:w-1/2 relative">
+              <div className="absolute -top-10 -left-10 w-40 h-40 bg-primary-100 rounded-full blur-3xl z-0 opacity-50"></div>
+              <img 
+                src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=2070&auto=format&fit=crop" 
+                alt="Indian professional meeting" 
+                className="relative z-10 rounded-[40px] shadow-2xl w-full h-[600px] object-cover"
+              />
+              <div className="absolute -bottom-8 -right-8 bg-white p-8 rounded-3xl shadow-2xl z-20 hidden md:block border border-slate-100">
+                <div className="flex items-center gap-4">
+                  <div className="bg-primary-600 text-white w-12 h-12 rounded-full flex items-center justify-center">
+                    <Users size={24} />
                   </div>
-                  <p className="text-slate-700 text-lg">{item}</p>
+                  <div>
+                    <p className="text-2xl font-bold text-slate-900">10,000+</p>
+                    <p className="text-slate-500 text-sm">Candidates Placed</p>
+                  </div>
                 </div>
-              ))}
+              </div>
             </div>
-            <div className="mt-8">
-              <Link href="/about" className="inline-flex items-center justify-center rounded-lg font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 bg-primary-600 text-white hover:bg-primary-700 shadow-sm h-14 px-8 text-lg">
-                Discover Our Story
-              </Link>
+            
+            <div className="lg:w-1/2">
+              <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-10 leading-tight">Why Industry Leaders Trust <span className="text-primary-600">NextHire</span></h2>
+              <div className="space-y-10">
+                {[
+                  { title: 'Global Network', desc: 'Unparalleled access to high-tier professionals across 15+ countries.' },
+                  { title: 'Precision Matching', desc: 'Our AI-enhanced screening process reduces hiring time by 40%.' },
+                  { title: 'Deep Expertise', desc: 'Specialized consultants who understand the nuances of your industry.' },
+                  { title: 'Value Driven', desc: 'We prioritize culture-add and long-term retention over quick fills.' }
+                ].map((item, idx) => (
+                  <div key={idx} className="flex items-start gap-6 group">
+                    <div className="mt-1 w-10 h-10 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center shrink-0 group-hover:bg-primary-600 group-hover:text-white transition-colors">
+                      <CheckCircle2 size={24} />
+                    </div>
+                    <div>
+                      <h4 className="text-xl font-bold text-slate-900 mb-2">{item.title}</h4>
+                      <p className="text-slate-600 text-lg leading-relaxed">{item.desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-14">
+                <Link href="/about">
+                  <Button size="lg" className="h-16 px-10 text-xl rounded-2xl shadow-xl shadow-primary-200">
+                    Discover Our Story
+                  </Button>
+                </Link>
+              </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <section className="py-24 bg-primary-950 text-white overflow-hidden relative">
+        <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+          <h2 className="text-4xl font-bold mb-16">What Our Clients Say</h2>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              { quote: "NextHire found us a CTO in record time. Their understanding of the Indian tech landscape is unmatched.", author: "Rajesh Kumar", role: "CEO, TechSphere India" },
+              { quote: "The most professional recruitment partner we've worked with. They truly care about finding the right cultural fit.", author: "Anjali Sharma", role: "HR Director, GlobalTech" },
+              { quote: "Highly recommend for any organization looking to scale their engineering teams in Bengaluru.", author: "Vikram Reddy", role: "VPE, CloudScale" }
+            ].map((testimonial, idx) => (
+              <div key={idx} className="bg-white/5 backdrop-blur-lg p-10 rounded-3xl border border-white/10 text-left">
+                <p className="text-primary-400 text-6xl font-serif mb-4">"</p>
+                <p className="text-xl text-slate-200 mb-8 italic leading-relaxed">{testimonial.quote}</p>
+                <div>
+                  <p className="font-bold text-lg">{testimonial.author}</p>
+                  <p className="text-primary-400 text-sm">{testimonial.role}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
