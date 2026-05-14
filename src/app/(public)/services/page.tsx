@@ -3,26 +3,26 @@ import React from 'react';
 export default function ServicesPage() {
   return (
     <div className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h1 className="text-5xl font-black text-white mb-8 tracking-tighter uppercase">Our Services</h1>
-      <p className="text-xl text-slate-400 mb-16 max-w-3xl leading-relaxed">
-        Next-gen recruitment solutions architected for the global marketplace.
+      <h1 className="text-4xl font-bold text-slate-900 mb-6">Our Services</h1>
+      <p className="text-lg text-slate-600 mb-12 max-w-3xl leading-relaxed">
+        Comprehensive recruitment solutions tailored to your unique needs across diverse industries.
       </p>
       
       <div className="grid md:grid-cols-2 gap-8">
-        <div className="bg-white/5 border border-white/10 p-10 rounded-[40px] backdrop-blur-xl">
-          <h2 className="text-3xl font-black text-primary-500 mb-8 tracking-tight uppercase">For Employers</h2>
+        <div className="bg-white p-10 shadow-sm border border-slate-100 border-t-4 border-primary-700">
+          <h2 className="text-2xl font-bold text-slate-900 mb-6 uppercase tracking-tight">For Employers</h2>
           <ul className="space-y-6">
-            <li className="flex flex-col"><span className="font-black text-white text-lg">EXECUTIVE SEARCH</span><span className="text-slate-400">Retained search for C-level and critical leadership roles.</span></li>
-            <li className="flex flex-col"><span className="font-black text-white text-lg">PERMANENT PLACEMENT</span><span className="text-slate-400">Finding the perfect long-term fit for your organization.</span></li>
-            <li className="flex flex-col"><span className="font-black text-white text-lg">CONTRACT STAFFING</span><span className="text-slate-400">Flexible workforce solutions for your project needs.</span></li>
+            <li className="flex flex-col"><span className="font-bold text-primary-700">Executive Search</span><span className="text-slate-600">Retained search for C-level and critical leadership roles.</span></li>
+            <li className="flex flex-col"><span className="font-bold text-primary-700">Permanent Placement</span><span className="text-slate-600">Finding the perfect long-term fit for your organization.</span></li>
+            <li className="flex flex-col"><span className="font-bold text-primary-700">Contract Staffing</span><span className="text-slate-600">Flexible workforce solutions for your project needs.</span></li>
           </ul>
         </div>
-        <div className="bg-white/5 border border-white/10 p-10 rounded-[40px] backdrop-blur-xl">
-          <h2 className="text-3xl font-black text-primary-500 mb-8 tracking-tight uppercase">For Job Seekers</h2>
+        <div className="bg-white p-10 shadow-sm border border-slate-100 border-t-4 border-slate-900">
+          <h2 className="text-2xl font-bold text-slate-900 mb-6 uppercase tracking-tight">For Job Seekers</h2>
           <ul className="space-y-6">
-            <li className="flex flex-col"><span className="font-black text-white text-lg">CAREER ACCELERATION</span><span className="text-slate-400">Expert guidance on your professional trajectory.</span></li>
-            <li className="flex flex-col"><span className="font-black text-white text-lg">PROFILE OPTIMIZATION</span><span className="text-slate-400">Making your digital presence stand out to top firms.</span></li>
-            <li className="flex flex-col"><span className="font-black text-white text-lg">STRATEGY COACHING</span><span className="text-slate-400">Tactical coaching to help you dominate your interviews.</span></li>
+            <li className="flex flex-col"><span className="font-bold text-slate-900">Career Acceleration</span><span className="text-slate-600">Expert guidance on your professional trajectory.</span></li>
+            <li className="flex flex-col"><span className="font-bold text-slate-900">Profile Optimization</span><span className="text-slate-600">Making your digital presence stand out to top firms.</span></li>
+            <li className="flex flex-col"><span className="font-bold text-slate-900">Strategy Coaching</span><span className="text-slate-600">Tactical coaching to help you dominate your interviews.</span></li>
           </ul>
         </div>
       </div>

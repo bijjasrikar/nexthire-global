@@ -19,15 +19,15 @@ export const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 z-50 w-full bg-[#020617]/80 backdrop-blur-xl border-b border-white/5">
+    <nav className="fixed top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <div className="flex items-center">
-            <Link href="/" className="flex items-center gap-3 group">
-              <div className="bg-primary-600 text-white p-2 rounded-xl group-hover:rotate-12 transition-transform">
+            <Link href="/" className="flex items-center gap-2 group">
+              <div className="bg-primary-700 text-white p-1.5 rounded-none">
                 <Briefcase size={22} />
               </div>
-              <span className="text-xl font-black text-white tracking-tighter">NEXT<span className="text-primary-500">HIRE</span></span>
+              <span className="text-xl font-bold text-slate-900 tracking-tight">NextHire<span className="text-primary-700">Global</span></span>
             </Link>
           </div>
 
@@ -37,14 +37,14 @@ export const Navbar = () => {
               <Link 
                 key={link.name} 
                 href={link.href}
-                className="text-sm font-bold text-slate-400 hover:text-white transition-colors tracking-wide"
+                className="text-sm font-bold text-slate-600 hover:text-primary-700 transition-colors uppercase tracking-widest"
               >
                 {link.name}
               </Link>
             ))}
             <Link 
               href="/admin/login" 
-              className="inline-flex items-center justify-center rounded-xl font-bold transition-all bg-white text-black hover:bg-slate-200 px-5 py-2.5 text-sm"
+              className="inline-flex items-center justify-center rounded-none font-bold transition-all bg-slate-900 text-white hover:bg-slate-800 px-6 py-2.5 text-sm uppercase tracking-widest"
             >
               Employer Login
             </Link>
