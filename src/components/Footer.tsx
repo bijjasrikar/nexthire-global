@@ -4,72 +4,61 @@ import { Briefcase, Mail, Phone, MapPin } from 'lucide-react';
 
 export const Footer = () => {
   return (
-    <footer className="bg-slate-900 text-slate-300">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 lg:gap-12">
+    <footer className="bg-[#020617] text-slate-400 border-t border-white/5 py-24">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-16">
           
           {/* Brand */}
-          <div className="col-span-1 md:col-span-1">
-            <Link href="/" className="flex items-center gap-2 mb-4">
-              <div className="bg-primary-600 text-white p-1.5 rounded-lg">
-                <Briefcase size={20} />
+          <div className="md:col-span-4">
+            <Link href="/" className="flex items-center gap-3 mb-8 group">
+              <div className="bg-primary-600 text-white p-2 rounded-xl group-hover:rotate-12 transition-transform">
+                <Briefcase size={22} />
               </div>
-              <span className="text-xl font-bold text-white">NextHire<span className="text-primary-500">Global</span></span>
+              <span className="text-2xl font-black text-white tracking-tighter uppercase">NEXTHIRE</span>
             </Link>
-            <p className="text-sm text-slate-400 mb-6">
-              Connecting top talent with world-class opportunities. Your global partner in professional recruitment.
+            <p className="text-lg text-slate-500 max-w-sm leading-relaxed mb-8">
+              Connecting elite Indian talent with the world's most innovative organizations through precision-focused recruitment.
             </p>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h3 className="text-white font-semibold mb-4">Quick Links</h3>
-            <ul className="space-y-3 text-sm">
-              <li><Link href="/" className="hover:text-primary-400 transition-colors">Home</Link></li>
-              <li><Link href="/about" className="hover:text-primary-400 transition-colors">About Us</Link></li>
-              <li><Link href="/services" className="hover:text-primary-400 transition-colors">Services</Link></li>
-              <li><Link href="/jobs" className="hover:text-primary-400 transition-colors">Find Jobs</Link></li>
-              <li><Link href="/contact" className="hover:text-primary-400 transition-colors">Contact</Link></li>
-            </ul>
-          </div>
+          {/* Links Grid */}
+          <div className="md:col-span-8 grid grid-cols-2 md:grid-cols-3 gap-12">
+            <div>
+              <h3 className="text-xs font-black uppercase tracking-widest text-white mb-8">Platform</h3>
+              <ul className="space-y-4 font-bold">
+                <li><Link href="/" className="hover:text-primary-500 transition-colors">Home</Link></li>
+                <li><Link href="/jobs" className="hover:text-primary-500 transition-colors">Find Jobs</Link></li>
+                <li><Link href="/services" className="hover:text-primary-500 transition-colors">Services</Link></li>
+                <li><Link href="/about" className="hover:text-primary-500 transition-colors">Our Story</Link></li>
+              </ul>
+            </div>
 
-          {/* Services */}
-          <div>
-            <h3 className="text-white font-semibold mb-4">Services</h3>
-            <ul className="space-y-3 text-sm">
-              <li><Link href="/services" className="hover:text-primary-400 transition-colors">Executive Search</Link></li>
-              <li><Link href="/services" className="hover:text-primary-400 transition-colors">Contract Staffing</Link></li>
-              <li><Link href="/services" className="hover:text-primary-400 transition-colors">Permanent Placement</Link></li>
-              <li><Link href="/services" className="hover:text-primary-400 transition-colors">HR Consulting</Link></li>
-            </ul>
-          </div>
+            <div>
+              <h3 className="text-xs font-black uppercase tracking-widest text-white mb-8">Specialties</h3>
+              <ul className="space-y-4 font-bold">
+                <li><Link href="/services" className="hover:text-primary-500 transition-colors">Tech Sourcing</Link></li>
+                <li><Link href="/services" className="hover:text-primary-500 transition-colors">Leadership</Link></li>
+                <li><Link href="/services" className="hover:text-primary-500 transition-colors">HR Strategy</Link></li>
+                <li><Link href="/services" className="hover:text-primary-500 transition-colors">Global Ops</Link></li>
+              </ul>
+            </div>
 
-          {/* Contact */}
-          <div>
-            <h3 className="text-white font-semibold mb-4">Contact Us</h3>
-            <ul className="space-y-4 text-sm">
-              <li className="flex items-start gap-3">
-                <MapPin size={18} className="text-primary-500 shrink-0 mt-0.5" />
-                <span>HITEC City,<br />Madhapur, Hyderabad, TG 500081</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Phone size={18} className="text-primary-500 shrink-0" />
-                <span>+91 98765 43210</span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Mail size={18} className="text-primary-500 shrink-0" />
-                <span>contact@nexthireglobal.com</span>
-              </li>
-            </ul>
+            <div className="col-span-2 md:col-span-1">
+              <h3 className="text-xs font-black uppercase tracking-widest text-white mb-8">Contact</h3>
+              <ul className="space-y-6">
+                <li className="flex flex-col"><span className="text-[10px] font-black uppercase tracking-widest text-slate-600 mb-1">Base</span><span className="font-bold text-slate-300">HITEC City, Hyderabad</span></li>
+                <li className="flex flex-col"><span className="text-[10px] font-black uppercase tracking-widest text-slate-600 mb-1">Email</span><span className="font-bold text-slate-300">hello@nexthire.global</span></li>
+              </ul>
+            </div>
           </div>
 
         </div>
 
-        <div className="border-t border-slate-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
-          <p>&copy; {new Date().getFullYear()} NextHire Global. All rights reserved.</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
+        <div className="mt-24 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+          <p className="text-xs font-black uppercase tracking-widest text-slate-700">© 2026 NEXTHIRE GLOBAL. ALL RIGHTS RESERVED.</p>
+          <div className="flex gap-10 text-xs font-black uppercase tracking-widest">
+            <Link href="/privacy" className="text-slate-700 hover:text-white transition-colors">Privacy</Link>
+            <Link href="/terms" className="text-slate-700 hover:text-white transition-colors">Terms</Link>
           </div>
         </div>
       </div>

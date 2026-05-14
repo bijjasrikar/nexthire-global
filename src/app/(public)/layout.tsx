@@ -9,14 +9,14 @@ export default function PublicLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <>
+    <div className="bg-[#020617] text-white min-h-screen flex flex-col">
       <Navbar />
-      <main className="flex-grow">
+      <main className="flex-grow pt-20">
         {children}
       </main>
       <Footer />
       <WhatsAppButton />
       <Chatbot />
-    </>
+    </div>
   );
 }
